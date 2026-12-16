@@ -6,16 +6,16 @@
     <description>Reframed Updates</description>
     <language>en</language>
     <item>
-      <title>Version 1.1.0</title>
-      <pubDate>Wed, 16 Dec 2026 11:37:49 +0000</pubDate>
-      <sparkle:version>1.1.0</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-      <description><![CDATA[<h3>Features</h3><ul><li><b>clips:</b> captions and screen cuts follow camera group clips (398127b)</li><li><b>clips:</b> edit camera and mic clips on the timeline (d4e4050)</li><li><b>clips:</b> preview follows camera group clips (8ed1d14)</li><li><b>clips:</b> export, stems and captions follow camera group clips (3b3c35f)</li><li><b>clips:</b> add camera group clip model and time map (515a220)</li><li><b>editor:</b> save and apply look presets (76288a0)</li><li><b>background:</b> add MixReview gradient presets (f36207b)</li><li><b>editor:</b> crop the screen video with optional cursor follow (2b8cdba)</li></ul><h3>Bug Fixes</h3><ul><li><b>shortcuts:</b> resolve default shortcuts by keyboard layout (5b5c183)</li><li><b>build:</b> give debug builds their own bundle ID and app name (6f35c16)</li><li><b>timeline:</b> double-click opens region editor, playback only from the ruler (cb3e4d6)</li></ul>]]></description>
+      <title>Version 1.1.1</title>
+      <pubDate>Wed, 16 Dec 2026 14:40:41 +0000</pubDate>
+      <sparkle:version>1.1.1</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <description><![CDATA[<h3>Bug Fixes</h3><ul><li><b>captions:</b> transcribe the current cut and keep words per cut piece (0d8a386)</li></ul>]]></description>
       <enclosure
-        url="https://github.com/bd5nf5qbmt-crypto/Reframed-Releases/releases/download/v1.1.0/Reframed-1.1.0.dmg"
-        length="22088525"
+        url="https://github.com/bd5nf5qbmt-crypto/Reframed-Releases/releases/download/v1.1.1/Reframed-1.1.1.dmg"
+        length="22113179"
         type="application/octet-stream"
-        sparkle:edSignature="v+mhOJEKMgQbttifV0YV93186cd+B8J2xKYPZda+VFZeGkn6YJW7C2F4IvYrn254qLWN1iT6qm3O9b5qWBoJDQ=="
+        sparkle:edSignature="lPYxZhzqtUgIY4e0iDju0D4Fs92d9YxLTbYR0UFHPuhEyur5Iw3o7JrKi+mcAi9tfpuRd7SOGP4g3QUhdj1sCA=="
       />
     </item>
   </channel>
